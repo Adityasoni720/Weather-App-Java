@@ -19,5 +19,8 @@ Tech Stack
 Sample Output
 Delhi Temperature is 32.4°C
 
-Author
-Arbaj Raza
+## 👨‍💻 Author
+
+**Aditya Soni**
+
+GitHub: https://github.com/Adityasoni720
